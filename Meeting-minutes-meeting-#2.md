@@ -8,4 +8,15 @@ The user backlog and stories were broken down into tasks.
 
 site design and UI.
 
+- Thinking of using MongoDB for the database 
+- Working on user stories
+- Open website, person prompted to make an account
+- Account
+- Login page
+- User is able to browse without logging in
+- Scour market
+- Deal with sessions
+- If user wants to do an action, then user needs to log in
+- Asks broker owner mortgager
+- Add mortgage calculator
 
