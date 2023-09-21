@@ -6,5 +6,6 @@ Roles were assigned to each team members.
 
 The user backlog and stories were broken down into tasks.
 
+site design and UI.
 
 
