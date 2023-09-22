@@ -19,4 +19,5 @@ site design and UI.
 - If user wants to do an action, then user needs to log in
 - Asks broker owner mortgager
 - Add mortgage calculator
+- work on the project together in the beginning, then break off individually afterwards
 
