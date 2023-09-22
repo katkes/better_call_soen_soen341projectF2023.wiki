@@ -20,4 +20,6 @@ site design and UI.
 - Asks broker owner mortgager
 - Add mortgage calculator
 - work on the project together in the beginning, then break off individually afterwards
-
+- buy, sell, rent actions
+- check if user is already in session to see if they have to log in or not
+- 
