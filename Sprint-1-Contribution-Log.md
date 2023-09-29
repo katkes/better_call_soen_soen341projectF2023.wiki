@@ -3,9 +3,11 @@
 | Roberto Rodriguez  | Write down user stories on wiki |1 hr|
 |   | Task breakdown for Renter and Homebuyer  | 3 hr |
 |   | Create and link sub-issues for all the tasks of Renter and Hombuyers  | 3 hr |
-|  |Create Contribution log on wiki  |1 hr|
+|   |Create Contribution log on wiki  |1 hr|
 | ------------- | ------------- |---|
-|  |  |  |
+| Mohamed Sanoko | Write down the ReadMe file | 2hr |
+    | Create Management Guidelines Wiki page | 30min |
+    | Create Team Rules Wiki page | 30min |
 | ------------- | ------------- |---|
 |  |  ||
 | ------------- | ------------- |---|
