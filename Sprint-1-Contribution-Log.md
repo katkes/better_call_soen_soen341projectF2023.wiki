@@ -9,7 +9,8 @@
 |   | Create Management Guidelines Wiki page | 30min |
 |   | Create Team Rules Wiki page | 30min |
 | ------------- | ------------- |---|
-|  |  ||
+| Tahsin Islam | Updating README file | 30 min |
+|   | Contributing to Meeting Minutes #1 | 40 min |
 | ------------- | ------------- |---|
 |  |  ||
 | ------------- | ------------- |---|
