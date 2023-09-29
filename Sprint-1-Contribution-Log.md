@@ -6,8 +6,8 @@
 |   |Create Contribution log on wiki  |1 hr|
 | ------------- | ------------- |---|
 | Mohamed Sanoko | Write down the ReadMe file | 2hr |
-    | Create Management Guidelines Wiki page | 30min |
-    | Create Team Rules Wiki page | 30min |
+|   | Create Management Guidelines Wiki page | 30min |
+|   | Create Team Rules Wiki page | 30min |
 | ------------- | ------------- |---|
 |  |  ||
 | ------------- | ------------- |---|
