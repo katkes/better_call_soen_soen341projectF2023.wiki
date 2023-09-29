@@ -18,7 +18,7 @@
 
 * Broker shall have access to a reschedule visit option allowing them to request an updated visit time, this shall be received by posting's user.
 
-#Homebuyer
+# Homebuyer
 
 **Backend:**
 
