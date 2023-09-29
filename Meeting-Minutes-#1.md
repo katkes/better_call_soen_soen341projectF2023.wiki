@@ -2,6 +2,8 @@ Date: 14th of September
 
 Time: 6:30 pm
 
+Location: Online
+
 Attendees:
 
 All team members were present
