@@ -2,6 +2,8 @@ Date: September 28, 2023
 
 Time: 4:30 PM
 
+Location: FG building, Concordia SWG campus
+
 Attendees:
 
 All team members were present 
