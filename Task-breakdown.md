@@ -22,17 +22,29 @@
 2. Broker shall search through all the postings available on the site's database and filter through them based on size, price (a range from max to min), location, number of bedrooms (X rooms or more), number of toilets, amenities available (air conditioning, fireplace, pool, patio, Wi-Fi, and more details to be determined later), type of property. The filter must update dynamically within 2 seconds, and the search may update dynamically but shall have a process time of no more than a second.
 
 **Database:**
-1. Storing and managing property listings.
 
-2. Storing and managing property visit requests.
+0. Database must store 4 different collections of data, profiles, property listings, visit requests, offers made on postings/listings.
 
-3. Storing and managing offers made on postings.
+    =>Profiles:
+     -Database must store each user's information in a unique profile (name, phone number, email, password and status(renter, buyer, broker or 
+     administrator )).
 
-4. Storing and managing user profiles and their roles (e.g., Broker).
+     -Profile shall contain 3 associated lists/collections (a newly created profile will has no relation with any other collection of data) of data: 
+     listing, visit requests and offers.
 
-5. Storing and managing property details (size, price, location, amenities, etc.) for search and filtering functionality.
+    =>Property listings:
+     -Database must store each Property listings uniquely. Listings includes photos, address, size, amenities, number of bedroom/toilets, type, 
+      status(for rent or for sale) and association to the user who made listing.
 
-6. Storing and managing visit scheduling information.
+    =>visit requests:
+     -Database must store each visit request uniquely. Visit requests must contain a date and a time. Visit requests have 2 associations, a listing and 
+      profile of the user who initiated the request.
+
+    =>offers:
+     -Database must store each offer uniquely. Offers can only be made on listings with a for sale status. Offers contain a price and have 2 
+      associations, a listing and profile of the user who initiated the offer.
+
+
 
 # Homebuyer
 
