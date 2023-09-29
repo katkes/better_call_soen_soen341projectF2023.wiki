@@ -1,6 +1,7 @@
 
 
 **Date:** September 21st 2023
+
 **Time:** 6:30 PM - 8:30 PM
 
 **Attendees:**
