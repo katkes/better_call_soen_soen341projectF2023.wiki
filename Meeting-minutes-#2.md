@@ -1,12 +1,13 @@
-Meeting Minutes
-Date: September 21st 2023
-Time: 6:30 PM - 8:30 PM
 
-Attendees:
+
+**Date:** September 21st 2023
+**Time:** 6:30 PM - 8:30 PM
+
+**Attendees:**
 
 all team members were present
 
-Agenda:
+**Agenda:**
 
 Vote on Team Name
 Breakdown of User Backlog and Stories into Tasks
@@ -17,7 +18,8 @@ User Story Prioritization
 Website Development
 Language/API Requirements
 Flowchart Creation
-Meeting Minutes:
+
+**Meeting Minutes:**
 
 1. Team Name Selection:
 
@@ -37,6 +39,7 @@ c. User Story Prioritization:
 - Discussion revolved around prioritizing user stories to determine the order of implementation based on importance and dependencies.
 
 d. Website Development:
+
 - The following aspects of the website were discussed:
 - Finalizing site design and user interface (UI).
 - Implementing user account creation on the website.
@@ -48,16 +51,16 @@ d. Website Development:
 - Incorporating a mortgage calculator.
 - Developing the buy, sell, and rent pages.
 
-To Do by Next Meeting:
+**To Do by Next Meeting:**
 
 Team members are tasked with looking into the languages and APIs required for the project and how they relate to each other.
 Create a flowchart illustrating the connections between different project components.
 
-Next Meeting:
+**Next Meeting:**
 
 The next meeting is scheduled for 28th of september.
 
-Adjournment:
+**Adjournment:**
 
 The meeting adjourned at 8:30 PM.
 Minutes Prepared By:
