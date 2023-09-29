@@ -1,5 +1,5 @@
 Meeting Minutes
-Date: September 14th 2023
+Date: September 21st 2023
 Time: 6:30 PM - 8:30 PM
 
 Attendees:
@@ -54,7 +54,7 @@ Team members are tasked with looking into the languages and APIs required for th
 Create a flowchart illustrating the connections between different project components.
 Next Meeting:
 
-The next meeting is scheduled for 21st of september.
+The next meeting is scheduled for 28th of september.
 Adjournment:
 
 The meeting adjourned at 8:30 PM.
