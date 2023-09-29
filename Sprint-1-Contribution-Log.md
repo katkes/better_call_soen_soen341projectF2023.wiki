@@ -14,10 +14,10 @@
 | Tahsin Islam | Updating README file | 30 min |
 |   | Contributing to Meeting Minutes #1 | 40 min |
 | ------------- | ------------- |---|
-|  |  ||
-| ------------- | ------------- |---|
-|  |  ||
-| ------------- | ------------- |---|
+| Carlo Aldabi | Write down meeting minutes #3 | 2h|
+|  | assign tasks on GitHub | 30 m|
+|  | task breakdown for administrator and broker | 1h|
+|  | contribute to README file | 20 m|
 |  |  ||
 | ------------- | ------------- |---|
 |  |  ||
