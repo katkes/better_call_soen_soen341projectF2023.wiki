@@ -1,5 +1,6 @@
 Date: September 28, 2023
-Time: 4:30 PM - 6:00 PM
+
+Time: 4:30 PM
 
 Attendees:
 
