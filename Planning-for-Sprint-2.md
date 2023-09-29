@@ -1,7 +1,7 @@
 | Issue # | User Story/Task Title                           | Story Points | Due Date | Associated Tasks/Task Description                                                                                         | Priority | Risk  | Responsible    |
 | ------- | ---------------------------------------------- | ------------ | -------- | --------------------------------------------------------------------------------------------------------------------------- | -------- | ----- | --------------- |
-| #2      | Homebuyer - Find Preferred Property             |              |          |
-| #3      | Property Renter - Find Preferred Property             |              |          |                                                                                                                              |          |       |               |
+| #2      | Homebuyer             |              |          |Find Preferred Property, Issues #6-#18
+| #3      | Property Renter             |              |          |   Find Preferred Property                                                                                                                           |          |       |               |
 | #6      | Homebuyer - Backend: Search for the property     |              |          | a. Implement logic to process user-entered specifications (location, size, etc.) and return a list of relevant properties. | Medium   | Low   | DevelopmentTeam |
 |         |                                                 |              |          | b. Handle filter changes and apply them to the existing list of properties, returning an updated list.                    | Medium   | Low   | DevelopmentTeam |
 | #9      | Homebuyer - Frontend: Search for the property    |              |          | Create the user interface for entering property specifications and applying filters.                                       | High     | Low   | DevelopmentTeam |
