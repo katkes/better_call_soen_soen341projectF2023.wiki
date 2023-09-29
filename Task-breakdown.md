@@ -15,6 +15,8 @@
 
 7. Broker shall have access to a reschedule visit option allowing them to request an updated visit time, and this shall be received by the posting's user.
 
+8. Broker shall save listing for later viewing. 
+
 **Frontend:**
 
 1. Broker submits an offer on a posting and shall receive confirmation when the offer is processed by the server and delivered to the posting's user (seller/landlord).
@@ -27,7 +29,7 @@
 
     =>Profiles:
      -Database must store each user's information in a unique profile (name, phone number, email, password and status(renter, buyer, broker or 
-     administrator )).
+     administrator ), favorites).
 
      -Profile shall contain 3 associated lists/collections (a newly created profile will has no relation with any other collection of data) of data: 
      listing, visit requests and offers.
