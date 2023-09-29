@@ -1,14 +1,14 @@
-Date: September 28, 2023
+**Date:** September 28, 2023
 
-Time: 4:30 PM
+**Time: **4:30 PM
 
-Location: FG building, Concordia SWG campus
+**Location:** FG building, Concordia SWG campus
 
-Attendees:
+**Attendees:**
 
 All team members were present 
 
-Agenda:
+**Agenda:**
 
 -Review of the Current Plan
 -Discussion on Sprint 1 Requirements
@@ -17,7 +17,7 @@ Agenda:
 -Task Assignment and Story Point Estimation
 -Team Breakdown
 
-Meeting Summary:
+**Meeting Summary:**
 
 Review of the Current Plan:
 
@@ -54,13 +54,13 @@ Backup Branch:
 
 The need for a backup branch was discussed, but further details about its implementation and maintenance will be addressed by the respective teams.
 
-Action Items:
+**Action Items:**
 
 All team members are to begin work on their assigned tasks for Sprint 1.
 Teams will collaborate closely within their designated areas (Front-end, Back-end, Database) to ensure smooth progress.
 The team will reconvene for regular progress updates.
 Next Meeting: To be announced.
 
-Meeting Adjourned: 6:00 PM
+**Meeting Adjourned:** 6:00 PM
 
-Meeting minutes marked by: Carlo Aldabi
+**Meeting minutes marked by: **Carlo Aldabi
