@@ -4,6 +4,8 @@
 
 **Time:** 6:30 PM - 8:30 PM
 
+**Location:** Online
+
 **Attendees:**
 
 all team members were present
