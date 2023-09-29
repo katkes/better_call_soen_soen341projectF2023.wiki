@@ -1,18 +1,20 @@
-Date: 14th of September
+**Date: **14th of September
 
-Time: 6:30 pm
+**Time:** 6:30 pm
 
-Location: Online
+**Location:** Online
 
-Attendees:
+**Attendees:**
 
 All team members were present
 
-Agenda:
+**Agenda:**
 
 Formatting how the site will look.
 Discussing the languages/APIs required and their interrelation.
-Meeting Details:
+
+
+**Meeting Details:**
 
 First Part: Formatting how the site will look
 
@@ -33,19 +35,19 @@ The team brainstormed a list of potential programming languages, frameworks, and
 Discussion revolved around the compatibility and integration of these technologies to ensure a seamless user experience.
 It was decided that further research would be necessary to evaluate the best combinations and dependencies.
 
-Action Items:
+**Action Items:**
 
 Carlo and Arnab will research and compile a list of potential programming languages and frameworks suitable for the project.
 Mohamed will explore API options and their compatibility with the chosen technologies.
 Tahsin and Roberto will investigate how the selected technologies can be integrated to optimize website functionality.
 
-Next Meeting:
+**Next Meeting:**
 
 The next meeting will be scheduled for 21st of september, where we will discuss the findings and progress on the action items.
 
-Adjournment:
+**Adjournment:**
 
 The meeting was adjourned at 8:30 PM.
 
-Minutes were marked by:
+**Minutes were marked by:**
 Keshan Kathiripilay
