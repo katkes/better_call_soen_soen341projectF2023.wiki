@@ -1,4 +1,4 @@
-## Broker:
+# Broker
 
 * Broker shall request property visit through a from on the website and receive confirmation when property visit request is processed and delivered to posting's user (seller/landlord).
 
