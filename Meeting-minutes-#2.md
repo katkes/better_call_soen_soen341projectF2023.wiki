@@ -52,9 +52,11 @@ To Do by Next Meeting:
 
 Team members are tasked with looking into the languages and APIs required for the project and how they relate to each other.
 Create a flowchart illustrating the connections between different project components.
+
 Next Meeting:
 
 The next meeting is scheduled for 28th of september.
+
 Adjournment:
 
 The meeting adjourned at 8:30 PM.
