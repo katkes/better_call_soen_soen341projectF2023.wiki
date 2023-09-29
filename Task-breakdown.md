@@ -149,4 +149,15 @@
 4. **Visitation Requests**
    - Store details of visitation requests, including property details, user information, and confirmation status.
 
+# System Administrator
+
+1. Administrator shall create new accounts.
+
+2. Administrator shall update information inside all user profiles.
+
+3. Administrator shall read through all profiles on the website.
+
+4. Administrator shall delete any profile.
+
+
 
