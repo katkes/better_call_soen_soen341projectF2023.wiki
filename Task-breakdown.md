@@ -23,7 +23,7 @@
 
 **Database:**
 
-0. Database must store 4 different collections of data, profiles, property listings, visit requests, offers made on postings/listings.
+1. Database must store 4 different collections of data, profiles, property listings, visit requests, offers made on postings/listings.
 
     =>Profiles:
      -Database must store each user's information in a unique profile (name, phone number, email, password and status(renter, buyer, broker or 
