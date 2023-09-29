@@ -45,7 +45,6 @@
       associations, a listing and profile of the user who initiated the offer.
 
 
-
 # Homebuyer
 
 **Backend:**
