@@ -13,6 +13,7 @@
 | ------------- | ------------- |---|
 | Tahsin Islam | Updating README file | 30 min |
 |   | Contributing to Meeting Minutes #1 | 40 min |
+|   | Edit Planning for Sprint #2 | 30 min |
 | ------------- | ------------- |---|
 | Carlo Aldabi | Write down meeting minutes #3 | 2h|
 |  | assign tasks on GitHub | 30 m|
