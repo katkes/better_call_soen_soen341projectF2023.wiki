@@ -21,4 +21,8 @@
 |  | contribute to README file | 20 m|
 |  |  ||
 | ------------- | ------------- |---|
-|  |  ||
+| Keshan Kathiripilay  |
+|   | Creation of site  | 3 hrs |
+|   | Research of servers, languages and technologies | 2 hrs |
+|   | Contribution on wiki pages  | 20 min |
+| ------------- | ------------- |---|
