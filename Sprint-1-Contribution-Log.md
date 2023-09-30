@@ -26,3 +26,8 @@
 |   | Research of servers, languages and technologies | 2 hrs |
 |   | Contribution on wiki pages  | 20 min |
 | ------------- | ------------- |---|
+| Arnab Das |
+|   | making issues and assigning them | 15m |
+|   | created files for code | 5m |
+|   | research for what languages and technology to use | 30 min |
+|   | worked on README file | 15m |
