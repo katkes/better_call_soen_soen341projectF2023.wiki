@@ -1,8 +1,10 @@
 | Name | Task | Time approximation |
 | ------------- | ------------- |---|
 | Roberto Rodriguez | | |
-| | | |
-| | | |
+| |implementing sign up functionality| 2hr|
+| |implementing properties in the database |1hr |
+| |implementing crud operations on brokers |3hr |
+| |implementing crud operations on properties|1hrs |
 | ------------- | ------------- |---|
 | Mohamed Sanoko | Planning basic tables needed for the database | 1 hr |
 | | Create favourites, mortgage_calculator, properties, visits, and users table| 3 hr |
