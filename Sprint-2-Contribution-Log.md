@@ -19,8 +19,10 @@
 | | | |
 | ------------- | ------------- |---|
 | Keshan Kathiripilay | 
-| | | |
-| | | |
+| | Setting up backend Django environment | 4hr |
+| | Contributing to Meeting Minutes #3,4,6 | 30mins |
+| | Making links between backend and frontend | 1hr |
+| | Resolving merge conflicts | 30mins |
 | ------------- | ------------- |---|
 | Arnab Das | | |
 | | | |
