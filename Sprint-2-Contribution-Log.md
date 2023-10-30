@@ -8,7 +8,7 @@
 | ------------- | ------------- |---|
 | Mohamed Sanoko | Planning basic tables needed for the database | 1 hr |
 | | Create favourites, mortgage_calculator, properties, visits, and users table| 3 hr |
-| | | |
+| | Acceptance Test 2 | 30 min |
 | ------------- | ------------- |---|
 | Tahsin Islam | Planning basic tables needed for the database | 1 hr |
 | | Create property, orders, broker and user tables | 45 mins |
