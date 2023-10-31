@@ -55,5 +55,37 @@
       * **Read:** link database to backend
       * **Update:** 
           * Property 
-              * Availabilities
+              * Availabilities (depends on Carlo's or Keshan's method)
+              * Price
+              * Amenities/attributes
+                  * Bedrooms
+                  * Bathrooms
+              * Type
+                  * Condo
+                  * Duplex
+          * User info 
+              * Name
+              * Email
+              * Password
+          * ID NEVER CHANGES
+      * **Delete:**
+          * Delete account
+          * Account settings
+   * Properties
+      * **Create:**
+          * Sidebar has options to post listings
+          * Plotting info
+          * Front -> Back -> SQL
+      * **Read:**
+          * SQL -> Backend
+      * **Update:**
+          * Links back to the property section in **Broker**
+      * **Delete:**
+          * Pencil symbol
+   * Have another meeting on Thursday 
+   * Might use Figma for database design
+
+
+
+
             
