@@ -24,6 +24,9 @@
 | | Making links between backend and frontend | 1hr |
 | | Resolving merge conflicts | 30mins |
 | ------------- | ------------- |---|
-| Arnab Das | | |
-| | | |
-| | | |
+| Arnab Das |
+| | Creating filter search form in frontend + CSS | 2h30 |
+| | create property display section of the website + CSS | 1h |
+| | Create property cards along with CSS configuration| 1h30 |
+| | generate buy page when clicking on buy button of card| 1h |
+| | Fix CSS problems that made the website difficult to work on and navigate | 3h |
