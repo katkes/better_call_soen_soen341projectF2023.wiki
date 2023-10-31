@@ -1,6 +1,6 @@
 **Date:** September 28, 2023
 
-**Time: **4:30 PM
+**Time:** 4:30 PM
 
 **Location:** FG building, Concordia SWG campus
 
