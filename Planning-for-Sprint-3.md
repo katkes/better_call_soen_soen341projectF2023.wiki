@@ -9,8 +9,8 @@
 |   #30  | Backend: Create form for property request | 2 | 2023-11-10 | Design and implement a form for users to submit property-related requests and inquiries | Low | Low | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
 |   #33  | Backend: Receiving offers made on postings by other users | 4 | 2023-11-10 | Develop the capability to receive and process offers submitted by other users on posted listings or content | High | High | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
 |   #34  | Backend: Submitting offers and receiving confirmation | 4 | 2023-11-19 | Implement the functionality to submit offers and handle the reception of confirmation for transactions or actions | High | High | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
+|   #36  | Frontend: Submitting offer on posting and receiving confirmation | 1 | 2023-11-10 | Create a user interface for submitting offers on postings and displaying confirmations upon successful submission | High | Low | Carlo Aldabi & Arnab Das & Tahsin Islam |
+|   #37  | Frontend: Searching through all the positngs available on the site's database and filter through them | 2 | 2023-11-10 | Design a user interface for searching and filtering through all the postings stored in the site's database | Medium | High | Carlo Aldabi & Arnab Das & Tahsin Islam |
 |     |  | ? | ? | ? | ? | ? | ? |
 |     |  | ? | ? | ? | ? | ? | ? |
 |     |  | ? | ? | ? | ? | ? | ? |
