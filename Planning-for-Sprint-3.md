@@ -12,16 +12,4 @@
 |   #36  | Frontend: Submitting offer on posting and receiving confirmation | 1 | 2023-11-10 | Create a user interface for submitting offers on postings and displaying confirmations upon successful submission | High | Low | Carlo Aldabi & Arnab Das & Tahsin Islam |
 |   #37  | Frontend: Searching through all the positngs available on the site's database and filter through them | 2 | 2023-11-10 | Design a user interface for searching and filtering through all the postings stored in the site's database | Medium | High | Carlo Aldabi & Arnab Das & Tahsin Islam |
 |     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
+
