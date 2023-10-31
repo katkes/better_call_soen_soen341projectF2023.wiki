@@ -63,4 +63,4 @@ Next Meeting: To be announced.
 
 **Meeting Adjourned:** 6:00 PM
 
-**Meeting minutes marked by: **Carlo Aldabi
+**Meeting minutes marked by:** Carlo Aldabi
