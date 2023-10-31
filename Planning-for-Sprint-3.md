@@ -6,9 +6,9 @@
 |   #9    | Frontend: Search for the property | 5 | 2023-11-10 | Create a user-friendly frontend interface for property search, allowing homebuyers to find and explore property listings based on various search criteria | High | Medium | Carlo Aldabi & Arnab Das & Tahsin Islam |
 |   #12    | Frontend: Search for brokers | 5 | 2023-11-10 | Develop a frontend feature that enables users to search for brokers, making it easier for homebuyers to find and connect with brokers who can assist them in their property transactions | High | Medium | Carlo Aldabi & Arnab Das & Tahsin Islam |
 |   #13  | Frontend: Mortgage Calculator | 1 | 2023-10-11 | Implemented a frontend module that provide users to calculate estimated mortgage payments, helping them make informed financial decisions | Low | Low | Carlo Aldabi & Arnab Das & Tahsin Islam |
-|     |  |  | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
-|     |  | ? | ? | ? | ? | ? | ? |
+|   #30  | Backend: Create form for property request | 2 | 2023-11-10 | Design and implement a form for users to submit property-related requests and inquiries | Low | Low | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
+|   #33  | Backend: Receiving offers made on postings by other users | 4 | 2023-11-10 | Develop the capability to receive and process offers submitted by other users on posted listings or content | High | High | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
+|   #34  | Backend: Submitting offers and receiving confirmation | 4 | 2023-11-19 | Implement the functionality to submit offers and handle the reception of confirmation for transactions or actions | High | High | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
 |     |  | ? | ? | ? | ? | ? | ? |
 |     |  | ? | ? | ? | ? | ? | ? |
 |     |  | ? | ? | ? | ? | ? | ? |
