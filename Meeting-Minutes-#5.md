@@ -82,8 +82,8 @@
           * Links back to the property section in **Broker**
       * **Delete:**
           * Pencil symbol
-   * Have another meeting on Thursday 
-   * Might use Figma for database design
+ * Have another meeting on Thursday 
+ * Might use Figma for database design
 
 
 
