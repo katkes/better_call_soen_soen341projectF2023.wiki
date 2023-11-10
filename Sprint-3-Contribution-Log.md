@@ -16,8 +16,8 @@
 | | | |
 | ------------- | ------------- |---|
 | Carlo Aldabi | | |
-| | | |
-| | | |
+| | integration of front-end with back-end | 3 hours |
+| | integrating various components of the front-end created by other teams members to existing system| 2 hours |
 | | | |
 | ------------- | ------------- |---|
 | Keshan Kathiripilay | | |
