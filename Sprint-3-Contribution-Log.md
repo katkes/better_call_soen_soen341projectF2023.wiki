@@ -1,8 +1,8 @@
 | Name | Task | Time approximation |
 | ------------- | ------------- |---|
 | Roberto Rodriguez | | |
-| | | |
-| | | |
+| | Implementing new functionalities and old functionalities |6 hrs |
+| | Bug Fixxing integrations between front end and back end|2 hrs |
 | | | |
 | ------------- | ------------- |---|
 | Mohamed Sanoko | | |
