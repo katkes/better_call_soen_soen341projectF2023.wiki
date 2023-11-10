@@ -11,7 +11,7 @@
 |  #37  | Frontend: Searching through all the postings available on the site's database and filter through them | 4 | unknown | Implement a search feature allowing users to explore all property listings stored in the site's database and apply filters to refine their search results | High | Medium | Carlo Aldabi & Arnab Das & Tahsin Islam |
 |   #40  | Database: Storing each visit request uniquely | 3 | unknown | 
 Database: Ensure the unique storage of each visit request in the system, preventing duplicate records for visitation requests | High | Medium | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
-|   #41  | Database: Storing each offer uniquely | 5 | unknown | Implement a system to store each offer uniquely, preventing duplicate records for property offers | High | Medium | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko|
+|   #41  | Database: Storing each offer uniquely | 5 | unknown | Implement a system to store each offer uniquely, preventing duplicate records for property offers | High | Medium | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
 | | | | | | | | |
 | | | | | | | | |
 | | | | | | | | |
