@@ -26,10 +26,11 @@
 | | Writing Sprint meeting minutes | 20 minutes |
 | ------------- | ------------- |---|
 | Arnab Das | | |
-| | | |
-| | | |
-| | | |
-
+| | Creating slider filter components for price, size, number of bathroom and bedrooms| 2h |
+| | Debugging components and fixing CSS problems| 2h |
+| | Synchronized proper pictures to be displayed for the respective property | 1h |
+| | Created account page component for when clicking on the profile picture | 1h |
+| |------------------------------------------------------------------------ | -- | 
 
 
 
