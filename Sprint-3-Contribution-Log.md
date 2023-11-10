@@ -6,8 +6,8 @@
 | | | |
 | ------------- | ------------- |---|
 | Mohamed Sanoko | | |
-| | | |
-| | | |
+| | Learning Django to be able to back up the Backend team for the next sprint | 5 hours |
+| | Writing the user acceptance tests | 30min |
 | | | |
 | ------------- | ------------- |---|
 | Tahsin Islam | | |
