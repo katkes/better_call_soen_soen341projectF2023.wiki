@@ -42,3 +42,9 @@ Agenda:
 * Emphasis has to be made on integration of past tools to help with this sprint
    *  Search for broker is very similar to search for property
    *  Submit offer could be done with forms(?)
+
+**For next meeting**
+* Kesh: API calls
+* Roberto: Planning for core feature implementation
+* Sano: Research database sqlite3
+* Front-end: How to get different views based on cookies(?)
