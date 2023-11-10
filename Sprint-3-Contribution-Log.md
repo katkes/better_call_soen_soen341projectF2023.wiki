@@ -21,9 +21,9 @@
 | | | |
 | ------------- | ------------- |---|
 | Keshan Kathiripilay | | |
-| | | |
-| | | |
-| | | |
+| | Implementing API for backend to client-side | 3 hours |
+| | Implementing API for client-side to beck-end | 3 hours |
+| | Writing Sprint meeting minutes | 20 minutes |
 | ------------- | ------------- |---|
 | Arnab Das | | |
 | | | |
