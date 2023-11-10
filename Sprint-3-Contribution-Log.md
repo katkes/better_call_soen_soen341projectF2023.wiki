@@ -11,7 +11,7 @@
 | | | |
 | ------------- | ------------- |---|
 | Tahsin Islam | | |
-| | | |
+| | Redesigning UI implemented from Sprint 1 & 2 | 4 hours |
 | | | |
 | | | |
 | ------------- | ------------- |---|
