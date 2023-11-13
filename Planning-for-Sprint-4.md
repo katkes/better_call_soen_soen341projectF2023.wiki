@@ -2,7 +2,7 @@
 |---------|-----------------------|--------------|----------|----------------------------------|----------|------|-------------|
 |   #7   | Backend: Request a visit to a property | 6 | unknown | Users can request to view a property, and the system will manage and store these requests | High | Medium | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko|
 |   #9  | Frontend: Search for the property | 4 | unknown | Implement property search functionality for users to find listings based on different criteria | Very High | Medium | Carlo Aldabi & Tashin Islam & Arnab Das |
-|   #12  | Frontend: Search for brokers | 5 | unknown | Develop a feature that allows users to search for brokers within the application based on specific criteria | High |  | Medium | Carlo Aldabi & Tahsin Islam & Arnab Das|
+|   #12  | Frontend: Search for brokers | 5 | unknown | Develop a feature that allows users to search for brokers within the application based on specific criteria | High | Medium | Carlo Aldabi & Tahsin Islam & Arnab Das |
 |   #13  | Frontend: Search for brokers | 5 | unknown | Implement a search feature that enables users to find brokers by applying filters such as location, expertise, or availability | High | Medium | Carlo Aldabi & Tahsin Islam & Arnab Das |
 |   #17  | Database: Visitation Requests | 6 | unknown | Store user visitation requests with property and date details | High | Medium | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
 |   #30  | Backend: Create form for property request | 3 | unknown | Develop a property request form to collect user input for property requests | High | Medium | Keshan Kathiripilay & Roberto Rodriguez & Mohamed Sanoko |
