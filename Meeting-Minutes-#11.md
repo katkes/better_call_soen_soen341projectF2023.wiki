@@ -46,13 +46,13 @@
 
 **Timeline:**
 1. Search
-  a. Search for properties
-     i. Tie backend to frontend
-  b. Search for brokers
+  - a. Search for properties
+     - i. Tie backend to frontend
+  - b. Search for brokers
 2. Request for property visit
-  a. Mortgage calculator
+  - a. Mortgage calculator
 3. Submit offer
-  a. Storage of offers
+   - a. Storage of offers
 4. Broker should receive offer
 5. Broker shall save listing for later viewing (favourites)
 6. Reschedule visit options
