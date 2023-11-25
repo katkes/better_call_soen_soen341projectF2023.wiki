@@ -13,11 +13,12 @@
   - Roberto Rodriguez
 
 **Timeline:**
+
 8. Request for property visit
-  a. Make sure cards are generated
-  b. Mortgage calculator
+  - a. Make sure cards are generated
+  - b. Mortgage calculator
 9. Submit offer
-  a. Storage of offers
+  - a. Storage of offers
 10. Broker should receive offer (end of high)
 11. Broker shall save listing for later viewing (favourites)
 12. Reschedule visit option
