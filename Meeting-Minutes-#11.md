@@ -60,12 +60,12 @@
 
 **Idea that makes us stand out:**
 - Email users
-   - Done with [Django](https://docs.djangoproject.com/en/4.2/topics/email/)
-   - Suggested estates based on what you’re looking at
-   - Pay to make your posting higher/more frequent
-   - Search optimization
-      - Multiple inputs
-      - Extending scope of search
+  - Done with [Django](https://docs.djangoproject.com/en/4.2/topics/email/)
+  - Suggested estates based on what you’re looking at
+  - Pay to make your posting higher/more frequent
+  - Search optimization
+     - Multiple inputs
+     - Extending scope of search
 
 - Code clean
-   - Clean up on Wednesday for SCRUM meeting: 10:30 AM
+  - Clean up on Wednesday for SCRUM meeting: 10:30 AM
