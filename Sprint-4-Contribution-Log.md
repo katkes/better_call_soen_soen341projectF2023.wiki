@@ -1,9 +1,9 @@
 | Name | Task | Time approximation |
 | ------------- | ------------- |---|
 | Roberto Rodriguez | 
-| | | |
-| | | |
-| | | |
+| |adding offer management backened | 3hrs|
+| |added more tests |1hr|
+| |refactoring code |3hrs |
 | ------------- | ------------- |---|
 | Mohamed Sanoko | 
 | | | |
