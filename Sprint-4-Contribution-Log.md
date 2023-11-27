@@ -11,9 +11,9 @@
 | | | |
 | ------------- | ------------- |---|
 | Tahsin Islam |
-| | | |
-| | | |
-| | | |
+| | Fixing UI of Home Page | 2 hrs |
+| | Fixing UI of Singular Card and buy property page | 1 hr |
+| | Fixing UI for Mortage Calculator | 30 min |
 | ------------- | ------------- |---|
 | Carlo Aldabi | 
 | | | |
