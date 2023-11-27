@@ -1,7 +1,7 @@
 | Name | Task | Time approximation |
 | ------------- | ------------- |---|
 | Roberto Rodriguez | 
-| |adding offer management backened | 3hrs|
+| |adding offer management backend | 3hrs|
 | |added more tests |1hr|
 | |refactoring code |3hrs |
 | ------------- | ------------- |---|
@@ -21,9 +21,8 @@
 | | | |
 | ------------- | ------------- |---|
 | Keshan Kathiripilay | 
-| | | |
-| | | |
-| | | |
+| | Implemented offer submission | 3hr |
+| | Worked on storage sessions | 2hr |
 | ------------- | ------------- |---|
 | Arnab Das |
 | | Mortgage calculator | 2h | 
