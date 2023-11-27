@@ -16,9 +16,9 @@
 | | Fixing UI for Mortage Calculator | 30 min |
 | ------------- | ------------- |---|
 | Carlo Aldabi | 
-| | | |
-| | | |
-| | | |
+| | Integrated mortgage calculator| 30 min |
+| | Implemented the search function on the front end| 3h|
+| | minor UI fixes| 30 min |
 | ------------- | ------------- |---|
 | Keshan Kathiripilay | 
 | | Implemented offer submission | 3hr |
