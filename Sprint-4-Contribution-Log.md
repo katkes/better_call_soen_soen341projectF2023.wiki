@@ -26,9 +26,9 @@
 | | | |
 | ------------- | ------------- |---|
 | Arnab Das |
-| | | |
-| | | |
-| | | |
+| | Mortgage calculator | 2h| 
+| | Debugging | 1h30 | 
+| | Debugging backend| 30min | 
 
 
 
